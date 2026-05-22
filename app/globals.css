@@ -1,0 +1,235 @@
+:root {
+  color-scheme: light;
+  font-family: var(--font-sans), system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+  background: #f7f2ec;
+  color: #111827;
+  --bg: #ffffff;
+  --surface: #fff9f1;
+  --surface-soft: rgba(255, 250, 240, 0.9);
+  --text: #111827;
+  --muted: #6b7280;
+  --gold: #c59a6f;
+  --black: #0f172a;
+  --green: #2f855a;
+  --border: rgba(15, 23, 42, 0.08);
+  --shadow: 0 24px 80px rgba(15, 23, 42, 0.08);
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  background: radial-gradient(circle at top, rgba(245, 231, 214, 0.95), transparent 30%), radial-gradient(circle at bottom right, rgba(203, 94, 32, 0.08), transparent 25%), #faf5f0;
+  color: var(--text);
+}
+
+button,
+input,
+textarea,
+select {
+  font: inherit;
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+img {
+  max-width: 100%;
+  display: block;
+}
+
+section {
+  padding: 4rem 1.5rem;
+}
+
+.container {
+  width: min(1200px, calc(100% - 3rem));
+  margin: 0 auto;
+}
+
+.flex-center {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.hero-grid {
+  display: grid;
+  gap: 2rem;
+  grid-template-columns: minmax(0, 1.3fr) minmax(320px, 1fr);
+}
+
+.card {
+  border: 1px solid var(--border);
+  background: var(--surface);
+  box-shadow: var(--shadow);
+  border-radius: 2rem;
+}
+
+.glass-card {
+  background: rgba(255, 255, 255, 0.82);
+  border: 1px solid rgba(255, 255, 255, 0.72);
+  backdrop-filter: blur(18px);
+  box-shadow: 0 24px 70px rgba(15, 23, 42, 0.08);
+  border-radius: 2rem;
+}
+
+.badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+  padding: 0.65rem 1rem;
+  border-radius: 999px;
+  background: rgba(232, 211, 180, 0.24);
+  color: var(--text);
+  font-size: 0.9rem;
+  font-weight: 700;
+}
+
+.primary-btn,
+.secondary-btn {
+  border: none;
+  border-radius: 999px;
+  padding: 1rem 1.7rem;
+  cursor: pointer;
+  transition: transform 200ms ease, box-shadow 200ms ease, background-color 200ms ease;
+}
+
+.primary-btn {
+  background: linear-gradient(135deg, #0f172a, #c59a6f);
+  color: #fff;
+  box-shadow: 0 20px 50px rgba(12, 37, 70, 0.18);
+}
+
+.primary-btn:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 24px 62px rgba(12, 37, 70, 0.24);
+}
+
+.secondary-btn {
+  background: transparent;
+  color: var(--black);
+  border: 1px solid rgba(15, 23, 42, 0.12);
+}
+
+.secondary-btn:hover {
+  transform: translateY(-2px);
+  background: rgba(15, 23, 42, 0.04);
+}
+
+.sticky-header {
+  position: sticky;
+  top: 0;
+  z-index: 50;
+  backdrop-filter: blur(18px);
+  background: rgba(255, 250, 240, 0.88);
+  border-bottom: 1px solid rgba(15, 23, 42, 0.06);
+}
+
+.navbar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+  padding: 1rem 0;
+}
+
+.nav-links {
+  display: flex;
+  gap: 1.25rem;
+  flex-wrap: wrap;
+}
+
+.nav-link {
+  font-size: 0.95rem;
+  color: var(--muted);
+  transition: color 160ms ease;
+}
+
+.nav-link:hover {
+  color: var(--black);
+}
+
+.hero-title {
+  font-size: clamp(3rem, 5vw, 5rem);
+  line-height: 0.95;
+  letter-spacing: -0.04em;
+}
+
+.hero-text {
+  max-width: 680px;
+  font-size: 1.05rem;
+  line-height: 1.9;
+  color: #4b5563;
+}
+
+.product-grid,
+.social-grid,
+.faq-grid,
+.stats-grid,
+.feature-grid {
+  display: grid;
+  gap: 1.5rem;
+}
+
+.product-grid {
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+}
+
+.social-grid {
+  grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+}
+
+.faq-grid {
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+}
+
+.stats-grid {
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+}
+
+.feature-grid {
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+}
+
+.footer {
+  padding: 3rem 0 2rem;
+  background: #0f172a;
+  color: rgba(255, 255, 255, 0.87);
+}
+
+.footer-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(170px, 1fr));
+  gap: 1.5rem;
+}
+
+.footer-link {
+  display: block;
+  margin-top: 0.85rem;
+  color: rgba(255, 255, 255, 0.72);
+}
+
+.footer-link:hover {
+  color: white;
+}
+
+@media (max-width: 900px) {
+  .hero-grid,
+  .feature-grid {
+    grid-template-columns: 1fr;
+  }
+
+  section {
+    padding: 3rem 1rem;
+  }
+}
